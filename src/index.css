@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 20% 97%;
+    --foreground: 220 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    --primary: 25 80% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 15% 92%;
+    --secondary-foreground: 220 20% 15%;
+
+    --muted: 30 10% 94%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 25 60% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 25 80% 48%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --success: 142 72% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --shadow-card: 0 2px 12px -2px hsl(25 80% 48% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(25 80% 48% / 0.15);
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 30 20% 95%;
+    --card: 220 18% 14%;
+    --card-foreground: 30 20% 95%;
+    --popover: 220 18% 14%;
+    --popover-foreground: 30 20% 95%;
+    --primary: 25 80% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 30 20% 95%;
+    --muted: 220 12% 22%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 25 60% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 22%;
+    --input: 220 15% 22%;
+    --ring: 25 80% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .property-card {
+    @apply bg-card rounded-lg overflow-hidden transition-all duration-300;
+    box-shadow: var(--shadow-card);
+  }
+  .property-card:hover {
+    box-shadow: var(--shadow-elevated);
+    transform: translateY(-4px);
+  }
+  .btn-primary-custom {
+    @apply bg-primary text-primary-foreground px-6 py-2.5 rounded-md font-medium transition-all duration-200;
+  }
+  .btn-primary-custom:hover {
+    @apply opacity-90;
+    transform: translateY(-1px);
+  }
+  .btn-outline-custom {
+    @apply border border-primary text-primary px-6 py-2.5 rounded-md font-medium transition-all duration-200 bg-transparent;
+  }
+  .btn-outline-custom:hover {
+    @apply bg-primary text-primary-foreground;
+  }
+  .btn-danger {
+    @apply bg-destructive text-destructive-foreground px-4 py-2 rounded-md font-medium transition-all duration-200;
+  }
+  .btn-danger:hover {
+    @apply opacity-90;
+  }
+  .form-input-custom {
+    @apply w-full px-4 py-2.5 rounded-md border border-input bg-background text-foreground transition-colors duration-200;
+  }
+  .form-input-custom:focus {
+    @apply outline-none ring-2 ring-ring border-transparent;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    @apply text-3xl font-bold text-foreground;
+  }
+  .admin-table {
+    @apply w-full bg-card rounded-lg overflow-hidden;
+    box-shadow: var(--shadow-card);
+  }
+  .admin-table th {
+    @apply px-4 py-3 text-left text-sm font-semibold text-muted-foreground bg-muted;
+  }
+  .admin-table td {
+    @apply px-4 py-3 text-sm border-t border-border;
+  }
+}

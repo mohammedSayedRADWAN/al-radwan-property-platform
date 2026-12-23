@@ -1,0 +1,396 @@
+{
+  "navbar": {
+    "home": "Home",
+    "properties": "Properties",
+    "about": "About Us",
+    "contact": "Contact",
+    "login": "Admin Login",
+    "admin": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "welcome": "Welcome to Al-Radwan Real Estate",
+    "headline": "Find Your Dream Home. Build Your Future.",
+    "subheadline": "Discover a curated selection of premium properties and high-yield investments tailored to your lifestyle.",
+    "searchPlaceholder": "Search by location, property type...",
+    "cta": "Search Now"
+  },
+  "search": {
+    "placeholder": "Search by name or location...",
+    "propertyType": {
+      "label": "Property Type",
+      "all": "All Properties",
+      "apartment": "Apartment",
+      "villa": "Villa",
+      "office": "Office",
+      "commercial": "Commercial"
+    },
+    "price": {
+      "min": "Min Price",
+      "max": "Max Price"
+    },
+    "filters": {
+      "advanced": "Advanced Filters",
+      "additional": "Additional Filters",
+      "reset": "Reset Filters",
+      "apply": "Show Results",
+      "mobileCta": "Find Your Property"
+    },
+    "saleType": {
+      "label": "Sale Type",
+      "all": "All Sale Types",
+      "primary": "Primary (Developer)",
+      "resale": "Resale"
+    },
+    "status": {
+      "label": "Property Status",
+      "all": "All Statuses",
+      "available": "Available",
+      "reserved": "Reserved",
+      "sold": "Sold"
+    },
+    "beds": "Bedrooms",
+    "baths": "Bathrooms",
+    "sortBy": {
+      "label": "Sort By",
+      "newest": "Newest First",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low"
+    },
+    "results": "Results"
+  },
+  "auth": {
+    "login": "Admin Login",
+    "signUp": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "signInBtn": "Sign In",
+    "signUpBtn": "Sign Up",
+    "pleaseWait": "Please wait...",
+    "alreadyAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "checkEmail": "Check your email to verify your account!",
+    "successLogin": "Logged in successfully!"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "addBtn": "Add Property",
+    "editTitle": "Edit Property",
+    "addTitle": "Add New Property",
+    "noProperties": "No properties yet. Add your first one!",
+    "onMarket": "On Market",
+    "offMarket": "Off Market",
+    "editBtn": "Edit",
+    "deleteBtn": "Delete",
+    "deleteConfirm": "Are you sure you want to delete this property?",
+    "successAdd": "Property added!",
+    "successUpdate": "Property updated!",
+    "successDelete": "Property deleted!",
+    "statusChanged": "Status changed to {{status}}"
+  },
+  "form": {
+    "internal": {
+      "title": "Internal Details (Not public)",
+      "ref": "Reference Number",
+      "developer": "Developer Name"
+    },
+    "basic": {
+      "title": "Property Title *",
+      "price": "Price *",
+      "location": "Location *",
+      "status": "Available Status",
+      "type": "Property Type",
+      "description": "Full Description *"
+    },
+    "details": {
+      "area": "Area (sqm)",
+      "beds": "Bedrooms",
+      "baths": "Bathrooms",
+      "payment": "Payment Method",
+      "cash": "Cash Only",
+      "installments": "Installments Only",
+      "both": "Both",
+      "downPayment": "Down Payment",
+      "years": "Years of Installments"
+    },
+    "media": {
+      "images": "Property Images",
+      "videos": "Property Videos",
+      "uploadImg": "Upload Images",
+      "uploadVid": "Upload Videos",
+      "vidLink": "YouTube / Drive / Facebook Video Link",
+      "addLink": "Add Video Link"
+    },
+    "actions": {
+      "save": "Save Property",
+      "saving": "Saving...",
+      "update": "Update Property",
+      "add": "Add Property",
+      "preview": "Live Preview",
+      "hide": "Hide Preview",
+      "cancel": "Cancel"
+    },
+    "messages": {
+      "uploadingImg": "Uploading {{count}} images...",
+      "uploadingVid": "Uploading {{count}} videos...",
+      "uploadError": "File upload failed."
+    },
+    "sections": {
+      "basic": "A. Basic Categorization",
+      "financial": "B. Financial Suite",
+      "physical": "C. Physical Specs",
+      "marketing": "D. Marketing & Location"
+    }
+  },
+  "placeholders": {
+    "ref": "e.g. REF-1024",
+    "price": "e.g. 2500000",
+    "title": "Enter property title...",
+    "location": "e.g. New Cairo, Egypt",
+    "description": "Describe the property features, views, neighborhood...",
+    "property_type": "e.g. Apartment, Villa",
+    "developer_name": "e.g. Emaar Misr",
+    "area": "e.g. 150",
+    "bedrooms": "e.g. 3",
+    "bathrooms": "e.g. 2",
+    "downPayment": "e.g. 500000",
+    "installments_years": "e.g. 7",
+    "addCustomAmenity": "Add custom amenity...",
+    "ownerName": "e.g. Ahmed Ali",
+    "ownerPhone": "e.g. 01012345678"
+  },
+  "propertyCard": {
+    "statusAvailable": "Available",
+    "statusSold": "Sold",
+    "statusRent": "For Rent",
+    "ctaView": "View Details",
+    "priceSuffix": "EGP",
+    "beds": "{{count}} Beds",
+    "baths": "{{count}} Baths",
+    "area": "{{sqm}} sqm",
+    "developer": "Developer"
+  },
+  "propertyDetails": {
+    "title": "Property Details",
+    "backToSearch": "Back to Search",
+    "notFound": "Property Not Found",
+    "notFoundDesc": "This property may have been sold, removed, or the link is broken.",
+    "price": "Price",
+    "downPayment": "Down Payment",
+    "installments": "Installments over {{years}} years",
+    "cashOnly": "Cash Only",
+    "description": "Property Description",
+    "videoTour": "Video Tour",
+    "amenities": "Amenities",
+    "noAmenities": "No amenities listed",
+    "relatedProperties": "Related Properties",
+    "contactWhatsApp": "Contact on WhatsApp",
+    "callNow": "Call Now",
+    "imagesCount": "{{count}} images"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "Redefining the Standard of Living Since 2009.",
+    "body1": "For over 15 years, Al-Radwan Real Estate has been a leader in providing integrated real estate solutions. We don't just broker properties; we match families with homes and investors with opportunities.",
+    "body2": "Our mission is to provide total transparency and unparalleled market insight, ensuring every client makes a confident and secure investment.",
+    "vision": "Our Vision",
+    "visionText": "To be the most trusted real estate partner in the region, known for luxury, integrity, and exceptional service.",
+    "features": {
+      "quality": "Premium Quality Finishing",
+      "design": "Inspired Architecture",
+      "service": "24/7 Expert Support",
+      "trust": "Legally Verified Assets"
+    },
+    "gallery": {
+      "tag": "Our Workspace",
+      "title": "Premium Interior & Departments",
+      "mainOffice": "Main Office",
+      "mainOfficeTitle": "The Heart of Al-Radwan",
+      "salesDept": "Sales Dept",
+      "salesDeptTitle": "Dedicated Success Teams",
+      "legalTeam": "Legal Team",
+      "legalTeamTitle": "Securing Your Future",
+      "customerSuccess": "Customer Success",
+      "customerSuccessTitle": "After-Sales Excellence",
+      "meetingSuite": "Meeting Suite",
+      "meetingSuiteTitle": "Client Consultation Space"
+    },
+    "insights": {
+      "tag": "Investment Tips",
+      "title": "Founder's Real Estate Hub",
+      "desc": "Exclusive tips and market insights directly from the experts who shaped Al-Radwan.",
+      "viewAll": "View All Tips",
+      "investmentTip": "Investment Tip",
+      "marketUpdate": "Market Update",
+      "buyingGuide": "Buying Guide",
+      "successStory": "Success Story",
+      "marketOutlook": "Market Outlook 2024",
+      "whyNewCairo": "Why New Cairo?",
+      "howToChoose": "How to Choose Your Unit",
+      "ourClientJourney": "Our Client Journey"
+    },
+    "team": {
+      "tag": "Our Experts",
+      "title": "The Minds Behind Al-Radwan",
+      "desc": "A dedicated team of professionals committed to delivering excellence and innovation in the Egyptian real estate market.",
+      "members": {
+        "m1": { "name": "Eng. Tarek Radwan", "role": "CEO & Founder" },
+        "m2": { "name": "Eng. Ahmed Mostafa", "role": "Lead Consultant" },
+        "m3": { "name": "Ms. Sarah Mohamed", "role": "Sales Manager" },
+        "m4": { "name": "Eng. Khaled Ali", "role": "Project Director" }
+      }
+    }
+  },
+  "contact": {
+    "header": "Let's Find Your Next Home",
+    "sub": "Our real estate experts are available 24/7 to answer your inquiries.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "service": "Service Type",
+      "subject": "Subject",
+      "message": "How can we help you?",
+      "submit": "Send Message",
+      "whatsapp": "Chat on WhatsApp"
+    },
+    "info": {
+      "email": "Email Us",
+      "phone": "Call Us",
+      "address": "Our Location",
+      "locationText": "New Cairo, Fifth Settlement, Egypt"
+    }
+  },
+  "footer": {
+    "description": "Premium real estate services committed to excellence and transparency in every transaction.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactInfo": "Contact Info",
+    "newsletter": {
+      "title": "Subscribe to our Newsletter",
+      "desc": "Stay updated with the latest properties and market trends in Egypt.",
+      "placeholder": "Enter your email address...",
+      "button": "Join Now"
+    },
+    "rights": "© {{year}} Al-Radwan Real Estate. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "home": {
+    "locations": {
+      "tag": "Explore Egypt's Prime Hubs",
+      "title": "Top Investment Locations",
+      "newCairo": "New Cairo",
+      "newCapital": "New Capital",
+      "northCoast": "North Coast",
+      "zayed": "Sheikh Zayed",
+      "sixthOctober": "6th of October",
+      "viewAll": "View all properties in {{location}}"
+    },
+    "featuredTitle": "Featured Properties",
+    "featuredSub": "Handpicked listings in the most prestigious locations.",
+    "viewMore": "View All Listings",
+    "jazura": {
+      "tag": "Future Vision for Modern Living",
+      "title": "Integrated Investment & Residential Solutions",
+      "desc": "The opportunity you were searching for has arrived! Jazura New Cairo in Al-Andalus by SAMCO Holding is the project that combines tranquility, elegance, and a golden location.",
+      "check1": "Own your fully finished apartment with ACs starting from 119m",
+      "check2": "Downpayment of 702,000 EGP and installments up to 10 years interest-free",
+      "check3": "25% construction footprint, 75% Crystal Lagoons and greenery",
+      "check4": "Integrated services: Open Air Gym – Swimming Pools – Nursery – Fine Dining",
+      "check5": "Steps from AUC and South 90th Street"
+    },
+    "servicesSec": {
+      "tag": "Our Premium Services",
+      "title": "Providing You with the Best Real Estate Options",
+      "desc": "We don’t just market properties; we connect families with their future homes and investors with golden opportunities. Enjoy absolute transparency and unmatched market insight.",
+      "promo1": "Live a truly luxurious residential experience within a fully serviced compound in the heart of Al-Andalus.",
+      "promo2": "Prices starting from 3,200,000 only, units starting from 100m, fully finished + ACs, with flexible payment plans up to 10 years.",
+      "promo3": "The compound has everything you need: Open Gym – Nursery – 4 Swimming Pools – Pharmacy – Hypermarket",
+      "promo4": "Book your unit now and start a life combining comfort, luxury, and smart investment.",
+      "cta": "Browse Properties"
+    },
+    "specialization": {
+      "tag": "Features We Are Proud Of",
+      "title": "What Sets Us Apart in the Market",
+      "watchVideo": "Watch Intro Video"
+    },
+    "team": {
+      "tag": "Our Team",
+      "title": "Radwan Real Estate Experts"
+    },
+    "process": {
+      "tag": "Working Process",
+      "title": "How We Work",
+      "step1": { "title": "Understanding Needs", "desc": "We listen carefully to your requirements and real estate aspirations." },
+      "step2": { "title": "Search & Development", "desc": "We prepare the best options that match your dreams." },
+      "step3": { "title": "Key Handover", "desc": "We handle all procedures so you can receive your property easily." }
+    },
+    "stats": {
+      "tag": "Performance Indicators",
+      "years": "Years of Trust",
+      "projects": "Projects Done",
+      "partners": "Success Partners",
+      "clients": "Happy Clients"
+    },
+    "testimonials": {
+      "tag": "Client's Feedback",
+      "title": "What They Say About Us",
+      "text": "My experience with Radwan Real Estate was exceptional by all standards. Professionalism in dealing, full transparency in every step, and credibility I haven't seen before. I highly recommend them to anyone looking for excellence."
+    },
+    "blog": {
+      "tag": "Latest News & Articles",
+      "title": "Discover the Latest Market & Finance News",
+      "item1": "10 Brilliant Ways to Decorate Your Home on a Budget",
+      "item2": "The Most Inspiring Interior Designs of 2024",
+      "item3": "Recent Commercial Real Estate Transactions & Growth Secrets",
+      "readMore": "Read More"
+    },
+    "cta": {
+      "title": "Looking for a Free Consultation?",
+      "desc": "We are always ready to help and answer your inquiries",
+      "btn": "Contact Us Now"
+    },
+    "developers": {
+      "tag": "Our Partners",
+      "title": "Featured Developers"
+    }
+  },
+  "common": {
+    "cash": "Cash",
+    "installments": "Installments",
+    "loading": "Loading..."
+  },
+  "services": {
+    "propertyManagement": "Property Management",
+    "realEstateSelling": "Real Estate Selling",
+    "consultingService": "Consulting Service",
+    "apartmentRent": "Apartment Rent"
+  },
+  "compound": {
+    "videoTour": "Video Tour",
+    "inventory": "Units Inventory",
+    "facilities": "Facilities & Amenities",
+    "about": "About the Compound",
+    "qa": "Questions & Answers",
+    "interested": "Interested in",
+    "contactDesc": "Get the latest floor plans, payment systems, and exclusive offers.",
+    "whatsappSales": "WhatsApp Sales",
+    "requestCallback": "Request Callback",
+    "startingFrom": "Starting from",
+    "developer": "Developer Name",
+    "delivery": "Delivery Date",
+    "startingPrice": "Starting Price",
+    "installments": "Installment Years",
+    "upTo": "Up to",
+    "years": "Years",
+    "tba": "TBA",
+    "unitType": "Unit Type",
+    "area": "Area (m²)",
+    "price": "Starting Price",
+    "action": "Action",
+    "requestDetails": "Request Details",
+    "request": "Request",
+    "viewGallery": "View Gallery"
+  }
+}

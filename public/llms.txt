@@ -1,0 +1,17 @@
+# Al-Radwan Real Estate
+
+> Premium real estate brokerage in Egypt offering apartments, villas, and investment properties across Cairo, New Cairo, the North Coast, and beyond.
+
+Al-Radwan Real Estate helps buyers and investors find, evaluate, and purchase residential and commercial properties in Egypt. The site lists available properties, developer compounds, company background, and contact details.
+
+## Pages
+
+- [Home](/): Featured properties, company overview, and services.
+- [Listings](/listings): Browse all available properties with filters for price, type, and location.
+- [About](/about): Company story, team, and values.
+- [Contact](/contact): Contact information and inquiry form.
+
+## Optional
+
+- [Property details](/property/:id): Individual property listings with photos, amenities, and pricing.
+- [Compound details](/compound/:id): Developer compound information and available units.
