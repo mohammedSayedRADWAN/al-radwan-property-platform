@@ -1,73 +1,88 @@
-# Welcome to your Lovable project
+# Al-Radwan Real Estate
 
-## Project info
+A bilingual (Arabic and English) real-estate platform where visitors browse, search and filter properties, and admins manage listings from a protected dashboard.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**[Live Demo](https://tark0realstate.lovable.app)**
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+**For visitors**
+- Property listings with search, sorting and filters for type, price, bedrooms, bathrooms, sale type and status
+- Property pages with an image gallery, and compound pages that list the units inside each compound
+- Arabic and English interface with right-to-left support
+- WhatsApp buttons that open a chat about a property
+- Responsive layout for mobile and desktop
 
-**Use Lovable**
+**For admins**
+- Login with Supabase Auth and a protected dashboard
+- Add, edit and delete properties through validated forms
+- Image and video uploads to Supabase Storage
+- Listings that refresh in real time when the data changes
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+| Area | Tools |
+| --- | --- |
+| Front-end | React 18, TypeScript, Vite, React Router |
+| UI | Tailwind CSS, shadcn/ui, Framer Motion |
+| Data and forms | TanStack Query, React Hook Form, Zod |
+| Localization | i18next, react-i18next |
+| Back-end | Supabase (PostgreSQL, Auth, Storage, Realtime) |
+| Testing | Vitest, React Testing Library |
 
-**Use your preferred IDE**
+## Security
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Row Level Security: everyone can read properties, only admins can add, edit or delete them.
+- Owner contact details live in a separate table that only admins can read.
+- Only admins can upload files to storage.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Getting Started
 
-Follow these steps:
+You need Node.js 18 or later and a Supabase project.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/mohammedSayedRADWAN/al-radwan-property-platform.git
+cd al-radwan-property-platform
+npm install
+cp .env.example .env
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Fill in `.env` with the values from your Supabase project settings:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+VITE_SUPABASE_PROJECT_ID=
+VITE_SUPABASE_PUBLISHABLE_KEY=
+VITE_SUPABASE_URL=
+```
 
-**Use GitHub Codespaces**
+The database schema is in [`supabase/`](supabase).
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Scripts
 
-## What technologies are used for this project?
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview the production build |
+| `npm test` | Run the tests |
+| `npm run lint` | Run ESLint |
 
-This project is built with:
+## Project Structure
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```
+src/
+  components/     UI components, forms and page sections
+  contexts/       Authentication context
+  hooks/          Data hooks for properties and compounds
+  i18n/           Arabic and English translations
+  integrations/   Supabase client and generated types
+  pages/          Application pages
+  services/       Compound queries and file uploads
+  utils/          Formatters and validators
+supabase/         Migrations, schema and seed data
+```
 
-## How can I deploy this project?
+## Author
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**Mohamed Sayed**: [GitHub](https://github.com/mohammedSayedRADWAN) | [LinkedIn](https://www.linkedin.com/in/mohamed-sayed-radwan/)
